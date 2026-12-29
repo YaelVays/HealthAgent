@@ -1,0 +1,14 @@
+certifi==2026.6.17
+charset-normalizer==3.4.7
+customtkinter==6.0.0
+darkdetect==0.8.0
+idna==3.18
+packaging==26.2
+pypiwin32==223
+python-dotenv==1.2.2
+pywin32==312
+requests==2.34.2
+setuptools==69.5.1
+truststore==0.10.5
+urllib3==2.7.0
+win10toast==0.9

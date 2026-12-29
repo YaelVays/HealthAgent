@@ -1,0 +1,74 @@
+{
+  "settings_history": [
+    {
+      "id": 1,
+      "valid_from": "2026-12-13",
+      "valid_until": "2027-01-12",
+      "daily_goal_ml": 2000,
+      "check_interval_minutes": 20,
+      "active_hours": {
+        "start": "07:00",
+        "end": "24:00"
+      },
+      "rules": {
+        "no_drink_before_meal_minutes": 20,
+        "no_drink_after_meal_minutes": 120
+      },
+      "another_rule": "שתיית 2 כוסות מים בבוקר"
+    }
+  ],
+  "settings_current_id": 1,
+  "meals_today": [
+    {
+      "time": "09:20",
+      "duration_minutes": 30
+    }
+  ],
+  "today": {
+    "date": "2026-12-13",
+    "drinks": [
+      {
+        "time": "11:24",
+        "amount_ml": 350
+      }
+    ],
+    "total_ml": 350
+  },
+  "history": [
+    {
+      "date": "2026-12-06",
+      "total_ml": 2150,
+      "goal_met": true
+    },
+    {
+      "date": "2026-12-07",
+      "total_ml": 1800,
+      "goal_met": false
+    },
+    {
+      "date": "2026-12-08",
+      "total_ml": 2400,
+      "goal_met": true
+    },
+    {
+      "date": "2026-12-09",
+      "total_ml": 1250,
+      "goal_met": false
+    },
+    {
+      "date": "2026-12-10",
+      "total_ml": 2000,
+      "goal_met": true
+    },
+    {
+      "date": "2026-12-11",
+      "total_ml": 2300,
+      "goal_met": true
+    },
+    {
+      "date": "2026-12-12",
+      "total_ml": 1650,
+      "goal_met": false
+    }
+  ]
+}

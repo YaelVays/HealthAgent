@@ -143,15 +143,6 @@ GEMINI_API_KEY=המפתח_שהעתקת
 
 ---
 
-## שימוש בדרישות הקורס
-
-| דרישה | איפה בפרויקט |
-|---|---|
-| יותר מ-class אחד | `DrinkEntry`, `MealEntry`, `Settings`, `DailyData` (ב-`models.py`) ו-`DrinkAgentApp` (ב-`gui.py`) |
-| חלוקה לקבצים עם import ביניהם | `gui` ← `agent` ← `tools` ← `models` |
-| `requests` | הפנייה ל-Gemini API ב-`agent.py` |
-| `tkinter` | הממשק הגרפי ב-`gui.py`, עם `customtkinter`, שבנוי על tkinter |
-
 ## ספריות עיקריות
 
 `requests` · `customtkinter` · `python-dotenv` · `truststore` · `win10toast`
